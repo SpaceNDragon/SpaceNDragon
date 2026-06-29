@@ -1,4 +1,7 @@
 <!-- Level 3: Add custom code -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?text=Hey Everyone!🕹️&animation=fadeIn&type=waving&color=gradient&height=100"/>
+</p>
 
 # 👋 Hi, I'm Nimesh!
 👩🏻‍💻 Software Engineer sharing about my journey and learnings in tech<br/>
