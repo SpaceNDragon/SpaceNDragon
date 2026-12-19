@@ -4,7 +4,7 @@
 
 I have a Master of Computer Applications from [University], India, and I'm looking for **internships and entry-level roles** in software engineering, software development and cybersecurity.
 
-📫 [LinkedIn](https://www.linkedin.com/in/YOUR-URL) · ✉️ YOUR-EMAIL · 📍 India
+📫 [LinkedIn](https://www.linkedin.com/in/nimeshapte/) · ✉️ nimeshapte99@gmail.com · 📍 Mumbai,India
 
 ---
 
