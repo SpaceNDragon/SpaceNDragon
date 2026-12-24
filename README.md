@@ -27,7 +27,7 @@
 
 > **Software engineer focused on security automation.** I build tools that take the repetitive work out of SOC triage—phishing analysis, IOC enrichment, and MITRE ATT&CK mapping.
 >
-> I hold a **Master of Computer Applications (MCA)** from `[Your University]`, India, and I'm actively looking for **internships and entry-level roles** in software engineering, software development, and cybersecurity (SOC, security automation, application security).
+> I hold a **Master of Computer Applications (MCA)** from `D.Y.Patil Deemed to be University, Navi-Mumbai`, India, and I'm actively looking for **internships and entry-level roles** in software engineering, software development, and cybersecurity (SOC, security automation, application security).
 
 ---
 
